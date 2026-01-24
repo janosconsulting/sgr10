@@ -48,6 +48,8 @@ namespace ReyDavid.Web.Controllers
 
             return View(oGestionar);
         }
+
+       
         public JsonResult Listar()
         {
             List<sp_ListarTareas> oLista = this.tareaServicio.ListarTareas();
